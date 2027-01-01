@@ -1,0 +1,223 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #210b38, #702b75, #d65d91);
+    color: white;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    position: relative;
+    z-index: 2;
+}
+
+.top-heart {
+    font-size: 35px;
+    margin-bottom: 15px;
+    animation: heartbeat 1.5s infinite;
+}
+
+h1 {
+    font-size: 42px;
+    color: #ffe4f2;
+    text-shadow: 0 0 20px #ff80c0;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #ffe2ef;
+    line-height: 1.7;
+}
+
+.decoration {
+    font-size: 32px;
+    margin: 25px 0;
+}
+
+.wish-box,
+.result-box {
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 25px;
+    padding: 30px 22px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+    backdrop-filter: blur(12px);
+}
+
+.wish-box h2 {
+    color: #ffe2f1;
+    margin-bottom: 15px;
+}
+
+.wish-box p {
+    margin-bottom: 18px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 2px solid #f8b9d9;
+    border-radius: 12px;
+    outline: none;
+    font-size: 16px;
+    background: #fff5fa;
+    color: #60214e;
+}
+
+button {
+    background: linear-gradient(45deg, #ff69a9, #ffb347);
+    border: none;
+    border-radius: 30px;
+    padding: 14px 25px;
+    margin-top: 15px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 18px rgba(255,105,169,0.4);
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 25px #ffb6d9;
+}
+
+.result-box {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+.result-box h2 {
+    color: #ffe2ef;
+    margin: 15px 0;
+}
+
+.gift {
+    font-size: 65px;
+    animation: bounce 1.5s infinite;
+}
+
+.message {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #fff4fa;
+    margin: 20px 0;
+}
+
+.final-wish {
+    color: #ffd36e !important;
+}
+
+.gift-message {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.18);
+    color: #fff1f8;
+    font-size: 17px;
+    line-height: 1.7;
+    animation: appear 1s ease;
+}
+
+.from {
+    margin-top: 25px;
+    color: #ffd7e9;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.share-btn {
+    background: linear-gradient(45deg, #8e44ad, #e84393);
+}
+
+footer {
+    margin: 35px 0 20px;
+    color: #ffe2ef;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+footer span {
+    font-size: 12px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 20px;
+    pointer-events: none;
+    animation: floatUp 6s linear forwards;
+    z-index: 1;
+}
+
+.sparkle {
+    position: fixed;
+    pointer-events: none;
+    animation: sparkle 1.5s ease-out forwards;
+    z-index: 5;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes sparkle {
+    to {
+        transform: scale(2) translateY(-40px);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 500px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    .container {
+        margin-top: 25px;
+    }
+
+    .wish-box,
+    .result-box {
+        padding: 22px 15px;
+    }
+}
